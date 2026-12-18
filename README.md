@@ -1,4 +1,4 @@
-# tokgate
+# TokGate
 
 Magpie 供应商插件。供应商 id 是 `dock`，和已安装的 `sub2api` 分开。
 
