@@ -49,7 +49,7 @@ export function DockPlugin() {
       cfg.provider ??= {}
       const was = cfg.provider[ID] ?? {}
       cfg.provider[ID] = {
-        name: "Asteria Dock",
+        name: "TokGate",
         npm: MESSAGES,
         ...was,
         models: was.models ?? {},
@@ -69,7 +69,7 @@ export function DockPlugin() {
       methods: [
         {
           type: "oauth",
-          label: "Asteria Dock",
+          label: "TokGate",
           authorize: async () => {
             const result = await login()
             return {

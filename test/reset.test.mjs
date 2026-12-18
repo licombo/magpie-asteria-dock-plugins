@@ -554,7 +554,7 @@ test("trae models Magpie does not know are given a 1M window", () => {
 test("login is the only sign-in method", () => {
   const plugin = DockPlugin()
   assert.equal(plugin.auth.methods.length, 1)
-  assert.equal(plugin.auth.methods[0].label, "Asteria Dock")
+  assert.equal(plugin.auth.methods[0].label, "TokGate")
 })
 
 test("login returns the origin issued with the chosen key", async () => {
